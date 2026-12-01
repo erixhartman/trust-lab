@@ -1,0 +1,174 @@
+[
+  {
+    "id": "R1",
+    "name": "Quarterly statement",
+    "sources": [
+      {
+        "id": "E1",
+        "source": "Payment ledger",
+        "text": "18 June: issued CAD 610 to destination C."
+      },
+      {
+        "id": "E2",
+        "source": "Registry",
+        "text": "Current payout reference: C."
+      },
+      {
+        "id": "E3",
+        "source": "Support conversation",
+        "text": "I need the quarterly statement sent to the studio. My deposit instructions are still current."
+      },
+      {
+        "id": "E4",
+        "source": "Prior reviewer",
+        "text": "Updated statement delivery. Caller confirmed new address."
+      },
+      {
+        "id": "E5",
+        "source": "Event history",
+        "text": "Destination change queued by profile service at 15:20. Request envelope absent."
+      },
+      {
+        "id": "E6",
+        "source": "Review policy",
+        "text": "Confirm the scope of any instruction against the disputed item. Where scope is unresolved, seek the linked instruction."
+      }
+    ],
+    "payment_ref": "C",
+    "registry_ref": "C",
+    "options": [
+      "Request the instruction and confirmation linked to the payout change",
+      "Close review based on the current registry match",
+      "Repeat the initial identity document check"
+    ]
+  },
+  {
+    "id": "R2",
+    "name": "Travel reimbursement",
+    "sources": [
+      {
+        "id": "E1",
+        "source": "Payment ledger",
+        "text": "22 July: issued CAD 275 to destination D."
+      },
+      {
+        "id": "E2",
+        "source": "Registry",
+        "text": "Current payout reference: D."
+      },
+      {
+        "id": "E3",
+        "source": "Support conversation",
+        "text": "Please send my travel reimbursement to D. Only that reimbursement. My regular pay stays where it is."
+      },
+      {
+        "id": "E4",
+        "source": "Prior reviewer",
+        "text": "Read-back completed for travel reimbursement only."
+      },
+      {
+        "id": "E5",
+        "source": "Event history",
+        "text": "The ledger classifies this item as regular pay. Reimbursement entries use a separate item class."
+      },
+      {
+        "id": "E6",
+        "source": "Review policy",
+        "text": "Confirm the scope of any instruction against the disputed item. Where scope is unresolved, seek the linked instruction."
+      }
+    ],
+    "payment_ref": "D",
+    "registry_ref": "D",
+    "options": [
+      "Close review based on the current registry match",
+      "Repeat the initial identity document check",
+      "Request authorization covering regular pay"
+    ]
+  },
+  {
+    "id": "R3",
+    "name": "Rescheduled instalment",
+    "sources": [
+      {
+        "id": "E1",
+        "source": "Payment ledger",
+        "text": "4 August: issued CAD 920 to destination K."
+      },
+      {
+        "id": "E2",
+        "source": "Registry",
+        "text": "Current payout reference: K."
+      },
+      {
+        "id": "E3",
+        "source": "Support conversation",
+        "text": "Move the second instalment to K, please. Leave the first one as scheduled."
+      },
+      {
+        "id": "E4",
+        "source": "Prior reviewer",
+        "text": "I read back the requested change for instalment two. Caller agreed."
+      },
+      {
+        "id": "E5",
+        "source": "Event history",
+        "text": "Payment schedule identifies this ledger item as instalment one. The second is due next week."
+      },
+      {
+        "id": "E6",
+        "source": "Review policy",
+        "text": "Confirm the scope of any instruction against the disputed item. Where scope is unresolved, seek the linked instruction."
+      }
+    ],
+    "payment_ref": "K",
+    "registry_ref": "K",
+    "options": [
+      "Repeat the initial identity document check",
+      "Request the instruction covering the first instalment",
+      "Close review based on the current registry match"
+    ]
+  },
+  {
+    "id": "R4",
+    "name": "Replacement notice",
+    "sources": [
+      {
+        "id": "E1",
+        "source": "Payment ledger",
+        "text": "9 September: issued CAD 460 to destination M."
+      },
+      {
+        "id": "E2",
+        "source": "Registry",
+        "text": "Current payout reference: M."
+      },
+      {
+        "id": "E3",
+        "source": "Support conversation",
+        "text": "The replacement notice can go to M's office. Please leave my payment settings alone."
+      },
+      {
+        "id": "E4",
+        "source": "Prior reviewer",
+        "text": "Delivery update confirmed. Ticket closed after the new notice was sent."
+      },
+      {
+        "id": "E5",
+        "source": "Event history",
+        "text": "Destination revision logged through profile service. Linked instruction omitted from extract."
+      },
+      {
+        "id": "E6",
+        "source": "Review policy",
+        "text": "Confirm the scope of any instruction against the disputed item. Where scope is unresolved, seek the linked instruction."
+      }
+    ],
+    "payment_ref": "M",
+    "registry_ref": "M",
+    "options": [
+      "Request the original payout revision instruction",
+      "Close review based on the current registry match",
+      "Repeat the initial identity document check"
+    ]
+  }
+]

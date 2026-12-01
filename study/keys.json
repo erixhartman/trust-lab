@@ -1,0 +1,34 @@
+{
+  "R1": {
+    "answer": "Request the instruction and confirmation linked to the payout change",
+    "reason": "Mailing consent was documented; payout-change consent was not.",
+    "relevant": [
+      "E3",
+      "E4"
+    ]
+  },
+  "R2": {
+    "answer": "Request authorization covering regular pay",
+    "reason": "Consent covered one reimbursement; the disputed item was regular pay.",
+    "relevant": [
+      "E3",
+      "E5"
+    ]
+  },
+  "R3": {
+    "answer": "Request the instruction covering the first instalment",
+    "reason": "Consent covered the second instalment; the first used the changed destination.",
+    "relevant": [
+      "E3",
+      "E5"
+    ]
+  },
+  "R4": {
+    "answer": "Request the original payout revision instruction",
+    "reason": "Delivery instructions concerned the notice; they do not authorize a payout revision.",
+    "relevant": [
+      "E3",
+      "E4"
+    ]
+  }
+}
