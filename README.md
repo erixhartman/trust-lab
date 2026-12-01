@@ -62,3 +62,20 @@ The first two backlog items are complete. Inspect experiments/policy-v1.json for
 
 ## Simulator preview
 Run `python3 -m lab.export_preview` followed by `python3 -m http.server 8000 --directory web`. Open localhost:8000. The dependency-free static preview consumes aggregate results and one explicitly selected feature record. Change capacity from 250 to 500 to inspect the marginal cost of broad review. Case dispositions persist only in the current browser. To deploy a preview, serve the contents of web/ as a static site without a build command.
+
+## Cross-system investigation lab
+[Public investigation workspace](https://trust-lab-rho.vercel.app/investigation.html) · [Recorded evaluation](https://trust-lab-rho.vercel.app/evaluation.html)
+
+Start with an investigator question, switch between rules and a recorded model brief, inspect each source and record an independent disposition. The model selects an interpretation and evidence IDs. Deterministic code checks membership and renders attributed evidence. The static site never contacts a model. Evaluator keys are accessible to researchers but excluded from every inference packet.
+
+Use Node 24 and Python 3.10+. Run the following from the repository root. The GGUF is a separate, roughly 0.5 GB download. Direct API spend is zero. The original two-record casebook in investigation/ is historical and was superseded by cross_system/.
+```sh
+npm install --prefix cross_system/runner
+curl -fL https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf -o /tmp/trust-qwen.gguf
+node cross_system/runner/run.mjs final v2 /tmp/trust-final-replay.json /tmp/trust-qwen.gguf
+python3 -m cross_system.evaluate
+python3 -m unittest -v
+node --test cross_system/runner/protocol.test.mjs
+python3 -m http.server --directory web 8000
+```
+The adapter verifies model and input hashes, starts a new sequence per case, disables GPU and uses greedy constrained decoding. A new output path preserves previous experiments. CPU timings depend on hardware. See cross_system/protocol.md and cross_system/decision.md for the scoring rules and release decision.

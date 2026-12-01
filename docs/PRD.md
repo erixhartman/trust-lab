@@ -13,3 +13,10 @@ Independent portfolio project. Product thesis and constraints supplied by Eric H
 5. Publishable memo records assumptions, selection, sensitivity, failure cases and remaining evidence needs. Publication requires Eric’s approval.
 
 **Boundaries.** Offline synthetic data only. No external payments, identity checks, operational fraud rules, automated interventions or public model calls. No claim of prevented loss. The synthetic score is an arbitrary ranking. A synthetic benchmark cannot establish analyst time savings or production effectiveness.
+
+## Cross-system investigation milestone
+The investigator needs to reconcile a specific payment reference across payment, registry, support, identity intake, history and policy records. An explainable score already communicates its own reasons. The proposed incremental value is finding which source matters, recognizing a conflict and knowing which record to request next. Domain and identity decisions remain with people.
+
+The first release narrows this hypothesis to one auditable task with three reference types. Compare an explicit join plus narrative extraction and ambiguity rules against local model evidence selection and classification. Both produce a reviewable brief with attributable findings and an unresolved question. A recorded exhibit may show model errors for evaluation. Default investigator output follows the stronger supported method.
+
+Acceptance requires a frozen casebook, reproducible paired outcomes, a diagnostic revision before final evaluation, direct access to source records, persistent independent reviewer disposition, three navigable product experiences and a public site with no inference endpoint. See cross_system/protocol.md for gates. The following milestone is independently scored factual grounding followed, only if justified, by a counterbalanced timed analyst study. No production decisioning or live customer data.

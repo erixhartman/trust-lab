@@ -10,7 +10,7 @@ ROOT = Path(__file__).parent / "investigation"
 class CasebookTests(unittest.TestCase):
     def test_frozen_inputs_keys_and_rubric(self):
         manifest = json.loads((ROOT / "manifest.json").read_text())
-        paths = {str(p.relative_to(ROOT)) for p in ROOT.glob("*/*.json")}
+        paths = {str(p.relative_to(ROOT)) for folder in ("cases", "keys") for p in (ROOT / folder).glob("*.json")}
         self.assertEqual(set(manifest), paths | {"RUBRIC.md"})
         for path, digest in manifest.items():
             self.assertEqual(hashlib.sha256((ROOT / path).read_bytes()).hexdigest(), digest)

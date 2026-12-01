@@ -1,0 +1,152 @@
+{
+  "id": "dev-baseline",
+  "split": "dev",
+  "method": "baseline",
+  "case_hash": "e8091e5332ff27e61a3d9622e50e364d06fb131f8f2b26c5f131e5e3b31ef1e1",
+  "prompt": null,
+  "model_hash": null,
+  "node": "v24.22.3",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "threads": 4,
+  "temperature": 0,
+  "cold_start_ms": 0.27640800000000354,
+  "api_cost_cad": 0,
+  "compute_cost": "unmeasured",
+  "records": [
+    {
+      "id": "F-301",
+      "summary": {
+        "relation": "match",
+        "claims": [
+          {
+            "text": "The payment reference agrees with the linked record.",
+            "evidence_ids": [
+              "E1",
+              "E4",
+              "E6"
+            ]
+          }
+        ],
+        "abstain": false,
+        "uncertainty": "Agreement concerns the reference only.",
+        "missing_information": [],
+        "human_question": "Does the cited source apply to this ticket?"
+      },
+      "ms": 0.42158099999994647
+    },
+    {
+      "id": "F-302",
+      "summary": {
+        "relation": "conflict",
+        "claims": [
+          {
+            "text": "The sources report different references for this payment.",
+            "evidence_ids": [
+              "E6",
+              "E3",
+              "E5"
+            ]
+          }
+        ],
+        "abstain": true,
+        "uncertainty": "The sources report different references for this payment.",
+        "missing_information": [
+          "Which source version should govern the reconciliation?"
+        ],
+        "human_question": "Which source version should govern the reconciliation?"
+      },
+      "ms": 0.03357600000003913
+    },
+    {
+      "id": "F-303",
+      "summary": {
+        "relation": "missing",
+        "claims": [
+          {
+            "text": "The supplied records do not establish a linked reference.",
+            "evidence_ids": [
+              "E5",
+              "E2",
+              "E4",
+              "E3"
+            ]
+          }
+        ],
+        "abstain": true,
+        "uncertainty": "The supplied records do not establish a linked reference.",
+        "missing_information": [
+          "Can the linked registry entry be obtained?"
+        ],
+        "human_question": "Can the linked registry entry be obtained?"
+      },
+      "ms": 0.39663300000000845
+    },
+    {
+      "id": "F-304",
+      "summary": {
+        "relation": "ambiguous",
+        "claims": [
+          {
+            "text": "More than one record could be linked to this payment.",
+            "evidence_ids": [
+              "E4",
+              "E1",
+              "E3",
+              "E2"
+            ]
+          }
+        ],
+        "abstain": true,
+        "uncertainty": "More than one record could be linked to this payment.",
+        "missing_information": [
+          "Which unique key distinguishes the candidate records?"
+        ],
+        "human_question": "Which unique key distinguishes the candidate records?"
+      },
+      "ms": 0.11447499999997035
+    },
+    {
+      "id": "F-305",
+      "summary": {
+        "relation": "match",
+        "claims": [
+          {
+            "text": "The payment reference agrees with the linked record.",
+            "evidence_ids": [
+              "E3",
+              "E6",
+              "E2"
+            ]
+          }
+        ],
+        "abstain": false,
+        "uncertainty": "Agreement concerns the reference only.",
+        "missing_information": [],
+        "human_question": "Does the cited source apply to this ticket?"
+      },
+      "ms": 0.016146999999989475
+    },
+    {
+      "id": "F-306",
+      "summary": {
+        "relation": "match",
+        "claims": [
+          {
+            "text": "The payment reference agrees with the linked record.",
+            "evidence_ids": [
+              "E2",
+              "E5",
+              "E1",
+              "E6"
+            ]
+          }
+        ],
+        "abstain": false,
+        "uncertainty": "Agreement concerns the reference only.",
+        "missing_information": [],
+        "human_question": "Does the cited source apply to this ticket?"
+      },
+      "ms": 0.015495999999984633
+    }
+  ]
+}
