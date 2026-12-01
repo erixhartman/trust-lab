@@ -1,0 +1,14 @@
+{
+  "caps": {
+    "balanced": 250,
+    "broad": 500,
+    "narrow": 100
+  },
+  "cutoffs": {
+    "balanced": 63,
+    "broad": 53,
+    "narrow": 69
+  },
+  "manifest_hash": "64359d8c008727316d8a1d38e3f1f3a24683e0089b211077e7d364ade1e66667",
+  "primary_capacity": 250
+}
