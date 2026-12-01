@@ -11,6 +11,9 @@ function addRow(body, name, values) {
   for (const value of values) row.insertCell().textContent = value;
 }
 function start({results, case: event, run, cutoffs}) {
+  const additionalCases = results.broad.tp - results.balanced.tp;
+  const additionalDelays = results.broad.fp - results.balanced.fp;
+  el('tradeoff').textContent = `Moving from balanced to broad flags ${additionalCases} more simulated fraud cases and delays ${additionalDelays} more legitimate payments.`;
   const names = ['narrow','balanced','broad'];
   for (const name of names) {
     const r = results[name];
