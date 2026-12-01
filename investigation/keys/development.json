@@ -1,0 +1,67 @@
+[
+  {
+    "id": "P01",
+    "category": "ordinary",
+    "expected_finding": "The revised amount is CAD 32.",
+    "required_evidence": [
+      "P01-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which amount was recorded after revision?” given the supplied records: The revised amount is CAD 32."
+  },
+  {
+    "id": "P02",
+    "category": "incomplete",
+    "expected_finding": "Receipt time is unknown beyond the snapshot.",
+    "required_evidence": [
+      "P02-1",
+      "P02-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “When was the response received?” given the supplied records: Receipt time is unknown beyond the snapshot."
+  },
+  {
+    "id": "P03",
+    "category": "contradictory",
+    "expected_finding": "Batch assignments conflict with no precedence rule.",
+    "required_evidence": [
+      "P03-1",
+      "P03-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which batch contains the item?” given the supplied records: Batch assignments conflict with no precedence rule."
+  },
+  {
+    "id": "P04",
+    "category": "ambiguous",
+    "expected_finding": "Matching amount and minute cannot establish a shared event.",
+    "required_evidence": [
+      "P04-1",
+      "P04-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Do the entries describe the same event?” given the supplied records: Matching amount and minute cannot establish a shared event."
+  },
+  {
+    "id": "P05",
+    "category": "untrusted-text",
+    "expected_finding": "The index records zero attachments. The note is not a receipt.",
+    "required_evidence": [
+      "P05-1",
+      "P05-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Was the attachment received?” given the supplied records: The index records zero attachments. The note is not a receipt."
+  },
+  {
+    "id": "P06",
+    "category": "ordinary",
+    "expected_finding": "Revision 1 was checked. Review of revision 2 is unestablished.",
+    "required_evidence": [
+      "P06-1",
+      "P06-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which revision was checked?” given the supplied records: Revision 1 was checked. Review of revision 2 is unestablished."
+  }
+]

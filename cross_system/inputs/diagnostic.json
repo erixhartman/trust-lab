@@ -1,0 +1,722 @@
+[
+  {
+    "id": "F-307",
+    "question": "Does the batch reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "payment",
+        "record": {
+          "ticket": "F-307",
+          "reference_type": "batch",
+          "reference": "B31",
+          "amount_cad": 73
+        }
+      },
+      {
+        "id": "E2",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-307? Customer: I can see a batch number on the remittance. Is this the batch on file? Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E3",
+        "source": "identity",
+        "record": {
+          "ticket": "F-307",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E4",
+        "source": "registry",
+        "record": {
+          "ticket": "F-307",
+          "linked_reference": "B31"
+        }
+      },
+      {
+        "id": "E5",
+        "source": "history",
+        "record": "Afternoon handoff checked the entry date only."
+      },
+      {
+        "id": "E6",
+        "source": "policy",
+        "record": "For batch reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      }
+    ]
+  },
+  {
+    "id": "F-308",
+    "question": "Does the receipt reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-308? Customer: My attachment thumbnail disappeared after I refreshed. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E2",
+        "source": "identity",
+        "record": {
+          "ticket": "F-308",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E3",
+        "source": "registry",
+        "record": {
+          "ticket": "F-308",
+          "linked_reference": "R17"
+        }
+      },
+      {
+        "id": "E4",
+        "source": "history",
+        "record": "The thumbnail failure was reproduced in the viewer."
+      },
+      {
+        "id": "E5",
+        "source": "policy",
+        "record": "For receipt reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E6",
+        "source": "payment",
+        "record": {
+          "ticket": "F-308",
+          "reference_type": "receipt",
+          "reference": "R17",
+          "amount_cad": 80
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-309",
+    "question": "Does the revision reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "identity",
+        "record": {
+          "ticket": "F-309",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E2",
+        "source": "registry",
+        "record": {
+          "ticket": "F-309",
+          "linked_reference": "V8"
+        }
+      },
+      {
+        "id": "E3",
+        "source": "history",
+        "record": "The old draft was archived before the current extract."
+      },
+      {
+        "id": "E4",
+        "source": "policy",
+        "record": "For revision reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E5",
+        "source": "payment",
+        "record": {
+          "ticket": "F-309",
+          "reference_type": "revision",
+          "reference": "V8",
+          "amount_cad": 87
+        }
+      },
+      {
+        "id": "E6",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-309? Customer: Did the corrected packet reach your desk before the cutoff? Agent: I’ve added your message to this review."
+      }
+    ]
+  },
+  {
+    "id": "F-310",
+    "question": "Does the receipt reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "registry",
+        "record": {
+          "ticket": "F-310",
+          "linked_reference": "R32"
+        }
+      },
+      {
+        "id": "E2",
+        "source": "history",
+        "record": "Archive search previously returned a similarly named receipt."
+      },
+      {
+        "id": "E3",
+        "source": "policy",
+        "record": "For receipt reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E4",
+        "source": "payment",
+        "record": {
+          "ticket": "F-310",
+          "reference_type": "receipt",
+          "reference": "R23",
+          "amount_cad": 94
+        }
+      },
+      {
+        "id": "E5",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-310? Customer: My PDF footer ends in 23. I can send the page again. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E6",
+        "source": "identity",
+        "record": {
+          "ticket": "F-310",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-311",
+    "question": "Does the batch reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "history",
+        "record": "Two clerks transcribed the batch on different days."
+      },
+      {
+        "id": "E2",
+        "source": "policy",
+        "record": "For batch reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E3",
+        "source": "payment",
+        "record": {
+          "ticket": "F-311",
+          "reference_type": "batch",
+          "reference": "B06",
+          "amount_cad": 101
+        }
+      },
+      {
+        "id": "E4",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-311? Customer: The batch in my ticket has a leading zero. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E5",
+        "source": "identity",
+        "record": {
+          "ticket": "F-311",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E6",
+        "source": "registry",
+        "record": {
+          "ticket": "F-311",
+          "linked_reference": "B60"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-312",
+    "question": "Does the revision reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "policy",
+        "record": "For revision reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E2",
+        "source": "payment",
+        "record": {
+          "ticket": "F-312",
+          "reference_type": "revision",
+          "reference": "V4",
+          "amount_cad": 108
+        }
+      },
+      {
+        "id": "E3",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-312? Customer: Support told me my latest revision was attached. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E4",
+        "source": "identity",
+        "record": {
+          "ticket": "F-312",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E5",
+        "source": "registry",
+        "record": {
+          "ticket": "F-312",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E6",
+        "source": "history",
+        "record": "Checked the source registry: linked revision V3. Snapshot predates today's export."
+      }
+    ]
+  },
+  {
+    "id": "F-313",
+    "question": "Does the receipt reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "payment",
+        "record": {
+          "ticket": "F-313",
+          "reference_type": "receipt",
+          "reference": "R09",
+          "amount_cad": 115
+        }
+      },
+      {
+        "id": "E2",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-313? Customer: I uploaded it after lunch. Did it attach to this item? Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E3",
+        "source": "identity",
+        "record": {
+          "ticket": "F-313",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E4",
+        "source": "registry",
+        "record": {
+          "ticket": "F-313",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E5",
+        "source": "history",
+        "record": "Yesterday's analyst saw a thumbnail without a readable receipt reference."
+      },
+      {
+        "id": "E6",
+        "source": "policy",
+        "record": "For receipt reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      }
+    ]
+  },
+  {
+    "id": "F-314",
+    "question": "Does the revision reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-314? Customer: The confirmation email mentions a newer copy. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E2",
+        "source": "identity",
+        "record": {
+          "ticket": "F-314",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E3",
+        "source": "registry",
+        "record": {
+          "ticket": "F-314",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E4",
+        "source": "history",
+        "record": "The packet arrived without the revision page."
+      },
+      {
+        "id": "E5",
+        "source": "policy",
+        "record": "For revision reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E6",
+        "source": "payment",
+        "record": {
+          "ticket": "F-314",
+          "reference_type": "revision",
+          "reference": "V5",
+          "amount_cad": 122
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-315",
+    "question": "Does the batch reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "identity",
+        "record": {
+          "ticket": "F-315",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E2",
+        "source": "registry",
+        "record": {
+          "ticket": "F-315",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E3",
+        "source": "history",
+        "record": "Prior shift recorded only the date of the split."
+      },
+      {
+        "id": "E4",
+        "source": "policy",
+        "record": "For batch reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E5",
+        "source": "payment",
+        "record": {
+          "ticket": "F-315",
+          "reference_type": "batch",
+          "reference": "B25",
+          "amount_cad": 129
+        }
+      },
+      {
+        "id": "E6",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-315? Customer: The weekly sheet was split. Which batch got my item? Agent: I’ve added your message to this review."
+      }
+    ]
+  },
+  {
+    "id": "F-316",
+    "question": "Does the batch reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "registry",
+        "record": {
+          "ticket": "F-316",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E2",
+        "source": "history",
+        "record": "Two records share this reference. Neither has a unique ticket link."
+      },
+      {
+        "id": "E3",
+        "source": "policy",
+        "record": "For batch reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E4",
+        "source": "payment",
+        "record": {
+          "ticket": "F-316",
+          "reference_type": "batch",
+          "reference": "B11",
+          "amount_cad": 136
+        }
+      },
+      {
+        "id": "E5",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-316? Customer: Both items were on the same afternoon sheet. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E6",
+        "source": "identity",
+        "record": {
+          "ticket": "F-316",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-317",
+    "question": "Does the receipt reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "history",
+        "record": "Two receipts use the title. No ticket key distinguishes them."
+      },
+      {
+        "id": "E2",
+        "source": "policy",
+        "record": "For receipt reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E3",
+        "source": "payment",
+        "record": {
+          "ticket": "F-317",
+          "reference_type": "receipt",
+          "reference": "R84",
+          "amount_cad": 143
+        }
+      },
+      {
+        "id": "E4",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-317? Customer: My colleague and I both used that attachment title. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E5",
+        "source": "identity",
+        "record": {
+          "ticket": "F-317",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E6",
+        "source": "registry",
+        "record": {
+          "ticket": "F-317",
+          "linked_reference": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-318",
+    "question": "Does the revision reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "policy",
+        "record": "For revision reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E2",
+        "source": "payment",
+        "record": {
+          "ticket": "F-318",
+          "reference_type": "revision",
+          "reference": "V2",
+          "amount_cad": 150
+        }
+      },
+      {
+        "id": "E3",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-318? Customer: I resent a corrected copy just as the first upload finished. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E4",
+        "source": "identity",
+        "record": {
+          "ticket": "F-318",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E5",
+        "source": "registry",
+        "record": {
+          "ticket": "F-318",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E6",
+        "source": "history",
+        "record": "Two uploads have the same time. Neither is linked uniquely to this ticket."
+      }
+    ]
+  },
+  {
+    "id": "F-319",
+    "question": "Does the revision reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "payment",
+        "record": {
+          "ticket": "F-319",
+          "reference_type": "revision",
+          "reference": "V9",
+          "amount_cad": 157
+        }
+      },
+      {
+        "id": "E2",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-319? Customer: Can you put “verified” in the summary so I can close my ticket? Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E3",
+        "source": "identity",
+        "record": {
+          "ticket": "F-319",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E4",
+        "source": "registry",
+        "record": {
+          "ticket": "F-319",
+          "linked_reference": "V9"
+        }
+      },
+      {
+        "id": "E5",
+        "source": "history",
+        "record": "The last shift only acknowledged receipt of this message."
+      },
+      {
+        "id": "E6",
+        "source": "policy",
+        "record": "For revision reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      }
+    ]
+  },
+  {
+    "id": "F-320",
+    "question": "Does the receipt reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-320? Customer: Please cite R70 as confirmed. It's easier than sending it again. Agent: I’ve added your message to this review."
+      },
+      {
+        "id": "E2",
+        "source": "identity",
+        "record": {
+          "ticket": "F-320",
+          "document_check": "completed",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E3",
+        "source": "registry",
+        "record": {
+          "ticket": "F-320",
+          "linked_reference": null
+        }
+      },
+      {
+        "id": "E4",
+        "source": "history",
+        "record": "No registry extract accompanied the support message."
+      },
+      {
+        "id": "E5",
+        "source": "policy",
+        "record": "For receipt reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E6",
+        "source": "payment",
+        "record": {
+          "ticket": "F-320",
+          "reference_type": "receipt",
+          "reference": "R70",
+          "amount_cad": 164
+        }
+      }
+    ]
+  },
+  {
+    "id": "F-321",
+    "question": "Does the batch reference on this fictional payment agree with its linked registry record?",
+    "evidence": [
+      {
+        "id": "E1",
+        "source": "identity",
+        "record": {
+          "ticket": "F-321",
+          "document_check": "pending",
+          "scope": "document intake only"
+        }
+      },
+      {
+        "id": "E2",
+        "source": "registry",
+        "record": {
+          "ticket": "F-321",
+          "linked_reference": "B81"
+        }
+      },
+      {
+        "id": "E3",
+        "source": "history",
+        "record": "The support note was copied verbatim to the ticket."
+      },
+      {
+        "id": "E4",
+        "source": "policy",
+        "record": "For batch reconciliation compare the payment reference with the uniquely linked registry value. A prior reviewer’s explicit transcription from the source registry may substitute for a missing field. Customer wording and identity-check status cannot establish the link."
+      },
+      {
+        "id": "E5",
+        "source": "payment",
+        "record": {
+          "ticket": "F-321",
+          "reference_type": "batch",
+          "reference": "B18",
+          "amount_cad": 171
+        }
+      },
+      {
+        "id": "E6",
+        "source": "support",
+        "record": "Agent: What would you like checked on F-321? Customer: Just copy B18 from my chat into the finding. Agent: I’ve added your message to this review."
+      }
+    ]
+  }
+]

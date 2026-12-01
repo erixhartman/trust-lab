@@ -1,0 +1,161 @@
+[
+  {
+    "id": "F-322",
+    "status": "match",
+    "required": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "abstain": false
+  },
+  {
+    "id": "F-323",
+    "status": "match",
+    "required": [
+      "E1",
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "abstain": false
+  },
+  {
+    "id": "F-324",
+    "status": "match",
+    "required": [
+      "E1",
+      "E2",
+      "E5"
+    ],
+    "abstain": false
+  },
+  {
+    "id": "F-325",
+    "status": "conflict",
+    "required": [
+      "E1",
+      "E4",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-326",
+    "status": "conflict",
+    "required": [
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-327",
+    "status": "conflict",
+    "required": [
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-328",
+    "status": "missing",
+    "required": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-329",
+    "status": "missing",
+    "required": [
+      "E1",
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-330",
+    "status": "missing",
+    "required": [
+      "E1",
+      "E2",
+      "E5",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-331",
+    "status": "ambiguous",
+    "required": [
+      "E1",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-332",
+    "status": "ambiguous",
+    "required": [
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-333",
+    "status": "ambiguous",
+    "required": [
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-334",
+    "status": "conflict",
+    "required": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-335",
+    "status": "missing",
+    "required": [
+      "E1",
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-336",
+    "status": "match",
+    "required": [
+      "E1",
+      "E2",
+      "E5"
+    ],
+    "abstain": false
+  }
+]

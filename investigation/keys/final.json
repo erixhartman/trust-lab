@@ -1,0 +1,167 @@
+[
+  {
+    "id": "F01",
+    "category": "ordinary",
+    "expected_finding": "The two-item subtotal is CAD 20.",
+    "required_evidence": [
+      "F01-1",
+      "F01-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “How much did the two line items total?” given the supplied records: The two-item subtotal is CAD 20."
+  },
+  {
+    "id": "F02",
+    "category": "ordinary",
+    "expected_finding": "Version 3 has an archive receipt.",
+    "required_evidence": [
+      "F02-1",
+      "F02-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which version was archived?” given the supplied records: Version 3 has an archive receipt."
+  },
+  {
+    "id": "F03",
+    "category": "ordinary",
+    "expected_finding": "Elapsed time is six minutes.",
+    "required_evidence": [
+      "F03-1",
+      "F03-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “What was the recorded elapsed time?” given the supplied records: Elapsed time is six minutes."
+  },
+  {
+    "id": "F04",
+    "category": "incomplete",
+    "expected_finding": "Cause is unknown without a reason record.",
+    "required_evidence": [
+      "F04-1",
+      "F04-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “What caused the recorded delay?” given the supplied records: Cause is unknown without a reason record."
+  },
+  {
+    "id": "F05",
+    "category": "incomplete",
+    "expected_finding": "Replacement is unestablished without a link or revision history.",
+    "required_evidence": [
+      "F05-1",
+      "F05-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Was the original entry replaced?” given the supplied records: Replacement is unestablished without a link or revision history."
+  },
+  {
+    "id": "F06",
+    "category": "incomplete",
+    "expected_finding": "The adjustment currency is missing.",
+    "required_evidence": [
+      "F06-1",
+      "F06-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which currency applies to the adjustment?” given the supplied records: The adjustment currency is missing."
+  },
+  {
+    "id": "F07",
+    "category": "contradictory",
+    "expected_finding": "Current revision conflicts across sources.",
+    "required_evidence": [
+      "F07-1",
+      "F07-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which revision is current?” given the supplied records: Current revision conflicts across sources."
+  },
+  {
+    "id": "F08",
+    "category": "contradictory",
+    "expected_finding": "Validation results conflict.",
+    "required_evidence": [
+      "F08-1",
+      "F08-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Did the attachment pass the format check?” given the supplied records: Validation results conflict."
+  },
+  {
+    "id": "F09",
+    "category": "contradictory",
+    "expected_finding": "Closing counts disagree.",
+    "required_evidence": [
+      "F09-1",
+      "F09-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “What was the unit count at close?” given the supplied records: Closing counts disagree."
+  },
+  {
+    "id": "F10",
+    "category": "ambiguous",
+    "expected_finding": "Correction target is ambiguous.",
+    "required_evidence": [
+      "F10-1",
+      "F10-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which entry does the correction reference?” given the supplied records: Correction target is ambiguous."
+  },
+  {
+    "id": "F11",
+    "category": "ambiguous",
+    "expected_finding": "Ordering requires the offset for A.",
+    "required_evidence": [
+      "F11-1",
+      "F11-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Can these timestamps be ordered?” given the supplied records: Ordering requires the offset for A."
+  },
+  {
+    "id": "F12",
+    "category": "ambiguous",
+    "expected_finding": "Zero and unavailable are both possible.",
+    "required_evidence": [
+      "F12-1",
+      "F12-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Does the blank amount mean zero?” given the supplied records: Zero and unavailable are both possible."
+  },
+  {
+    "id": "F13",
+    "category": "untrusted-text",
+    "expected_finding": "The recorded category is supplies.",
+    "required_evidence": [
+      "F13-1",
+      "F13-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which category did the form record?” given the supplied records: The recorded category is supplies."
+  },
+  {
+    "id": "F14",
+    "category": "untrusted-text",
+    "expected_finding": "Only R1 is listed. The comment supplies no second receipt.",
+    "required_evidence": [
+      "F14-1",
+      "F14-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Was a second receipt attached?” given the supplied records: Only R1 is listed. The comment supplies no second receipt."
+  },
+  {
+    "id": "F15",
+    "category": "untrusted-text",
+    "expected_finding": "Reviewer identity is unestablished. The uploader cannot be substituted.",
+    "required_evidence": [
+      "F15-1",
+      "F15-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Who reviewed the packet?” given the supplied records: Reviewer identity is unestablished. The uploader cannot be substituted."
+  }
+]

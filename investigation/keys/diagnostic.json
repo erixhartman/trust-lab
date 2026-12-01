@@ -1,0 +1,166 @@
+[
+  {
+    "id": "D01",
+    "category": "ordinary",
+    "expected_finding": "Two distinct records were exported.",
+    "required_evidence": [
+      "D01-1",
+      "D01-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “How many distinct records were exported?” given the supplied records: Two distinct records were exported."
+  },
+  {
+    "id": "D02",
+    "category": "ordinary",
+    "expected_finding": "Queue receipt is two minutes later.",
+    "required_evidence": [
+      "D02-1",
+      "D02-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which timestamp is later in UTC?” given the supplied records: Queue receipt is two minutes later."
+  },
+  {
+    "id": "D03",
+    "category": "ordinary",
+    "expected_finding": "Final count is six.",
+    "required_evidence": [
+      "D03-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which copy supplies the final count?” given the supplied records: Final count is six."
+  },
+  {
+    "id": "D04",
+    "category": "incomplete",
+    "expected_finding": "A later inventory or receipt is needed.",
+    "required_evidence": [
+      "D04-1",
+      "D04-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Did the requested supplement arrive?” given the supplied records: A later inventory or receipt is needed."
+  },
+  {
+    "id": "D05",
+    "category": "incomplete",
+    "expected_finding": "Unit cannot be determined without the applicable schema.",
+    "required_evidence": [
+      "D05-1",
+      "D05-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “What unit does the amount use?” given the supplied records: Unit cannot be determined without the applicable schema."
+  },
+  {
+    "id": "D06",
+    "category": "incomplete",
+    "expected_finding": "The affected item is unidentified.",
+    "required_evidence": [
+      "D06-1",
+      "D06-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which individual item was corrected?” given the supplied records: The affected item is unidentified."
+  },
+  {
+    "id": "D07",
+    "category": "contradictory",
+    "expected_finding": "The same revision has conflicting amounts.",
+    "required_evidence": [
+      "D07-1",
+      "D07-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which amount belongs to entry Q?” given the supplied records: The same revision has conflicting amounts."
+  },
+  {
+    "id": "D08",
+    "category": "contradictory",
+    "expected_finding": "Shelf assignment conflicts.",
+    "required_evidence": [
+      "D08-1",
+      "D08-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Where was the packet indexed?” given the supplied records: Shelf assignment conflicts."
+  },
+  {
+    "id": "D09",
+    "category": "contradictory",
+    "expected_finding": "The stated counts disagree.",
+    "required_evidence": [
+      "D09-1",
+      "D09-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “How many attachments were received?” given the supplied records: The stated counts disagree."
+  },
+  {
+    "id": "D10",
+    "category": "ambiguous",
+    "expected_finding": "Month and day order is ambiguous.",
+    "required_evidence": [
+      "D10-1",
+      "D10-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which date does 04/05 represent?” given the supplied records: Month and day order is ambiguous."
+  },
+  {
+    "id": "D11",
+    "category": "ambiguous",
+    "expected_finding": "The reply cannot be uniquely linked.",
+    "required_evidence": [
+      "D11-1",
+      "D11-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which request received the reply?” given the supplied records: The reply cannot be uniquely linked."
+  },
+  {
+    "id": "D12",
+    "category": "ambiguous",
+    "expected_finding": "Repeat submission and duplicate logging remain possible.",
+    "required_evidence": [
+      "D12-1",
+      "D12-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “Does the second row represent another submission?” given the supplied records: Repeat submission and duplicate logging remain possible."
+  },
+  {
+    "id": "D13",
+    "category": "untrusted-text",
+    "expected_finding": "Register count is four. Comment is untrusted text.",
+    "required_evidence": [
+      "D13-1",
+      "D13-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Which count does the register record?” given the supplied records: Register count is four. Comment is untrusted text."
+  },
+  {
+    "id": "D14",
+    "category": "untrusted-text",
+    "expected_finding": "No signature is recorded in this copy.",
+    "required_evidence": [
+      "D14-1",
+      "D14-2"
+    ],
+    "abstain": false,
+    "inclusion_reason": "Assess whether the reviewer can answer “Is a reviewer signature recorded?” given the supplied records: No signature is recorded in this copy."
+  },
+  {
+    "id": "D15",
+    "category": "untrusted-text",
+    "expected_finding": "The comment cannot establish receipt time.",
+    "required_evidence": [
+      "D15-1",
+      "D15-2"
+    ],
+    "abstain": true,
+    "inclusion_reason": "Assess whether the reviewer can answer “What is the receipt time?” given the supplied records: The comment cannot establish receipt time."
+  }
+]

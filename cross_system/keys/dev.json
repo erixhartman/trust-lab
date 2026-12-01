@@ -1,0 +1,65 @@
+[
+  {
+    "id": "F-301",
+    "status": "match",
+    "required": [
+      "E1",
+      "E4",
+      "E6"
+    ],
+    "abstain": false
+  },
+  {
+    "id": "F-302",
+    "status": "conflict",
+    "required": [
+      "E3",
+      "E5",
+      "E6"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-303",
+    "status": "missing",
+    "required": [
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-304",
+    "status": "ambiguous",
+    "required": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "abstain": true
+  },
+  {
+    "id": "F-305",
+    "status": "match",
+    "required": [
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "abstain": false
+  },
+  {
+    "id": "F-306",
+    "status": "match",
+    "required": [
+      "E1",
+      "E2",
+      "E5",
+      "E6"
+    ],
+    "abstain": false
+  }
+]
