@@ -59,3 +59,6 @@ python3 -m lab.benchmark holdout
 python3 -m unittest -v
 ```
 The first two backlog items are complete. Inspect experiments/policy-v1.json for the frozen cutoffs and experiments/holdout-v1.json for all confusion cells, rates, values and hypothetical costs. The generator allocates positives before drawing overlapping artificial scores. Its score distributions encode the assumed separability of these classes. Evidence IDs are placeholders for the later case workspace. The next increment is the comparison dashboard.
+
+## Simulator preview
+Run `python3 -m lab.export_preview` followed by `python3 -m http.server 8000 --directory web`. Open localhost:8000. The dependency-free static preview consumes aggregate results and one explicitly selected feature record. Change capacity from 250 to 500 to inspect the marginal cost of broad review. Case dispositions persist only in the current browser. To deploy a preview, serve the contents of web/ as a static site without a build command.
