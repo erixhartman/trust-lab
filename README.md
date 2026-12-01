@@ -1,0 +1,51 @@
+# Trust Lab
+Independent synthetic payment review experiment. Start with the [one-page product brief](docs/PRD.md). The initial increment is a hand-checkable policy evaluator.
+
+## Run locally
+From this directory with Python 3.10+ installed, run:
+```sh
+python3 -m unittest -v
+python3 -m lab.example
+```
+No dependencies, accounts, environment variables or network calls. Inspect the balanced result first. One event occupies each confusion-matrix cell. All monetary fields in CLI output are Canadian cents. The four-event fixture deliberately has two positives so arithmetic is easy to audit.
+
+## Architecture and schema
+Python owns generation, policy execution and evaluation. Planned React/TypeScript/Vite dashboard consumes exported JSON. A static Vercel deployment can serve the demo. Keep labels outside the frontend build and export only aggregate evaluator results or explicitly marked evaluator examples. A public static evaluator example is inspectable by anyone. The separation protects experiment integrity.
+```mermaid
+flowchart TD
+ G[Seeded generator] --> E[Event features]
+ G --> L[Frozen labels]
+ E --> P[Policy decisions]
+ P --> M[Offline evaluator]
+ L --> M
+ M --> U[Comparison dashboard]
+ E --> C[Case workspace]
+ C --> A[Evidence-only summary]
+ A --> H[Human disposition]
+```
+
+| Record | Fields and use |
+|---|---|
+| Event | event_id, amount_cents, score (integer 0–100). Generator adds UTC timestamp and evidence_ids. Review when score ≥ cutoff. |
+| Evidence (planned) | evidence_id, event_id, kind, synthetic observation. Allowlist fields and IDs per case. Treat text as data. |
+| Label | event_id → boolean. True means the event was generated as a fictional fraud positive. False means generated legitimate. Ambiguity describes observable evidence, independent of the label. |
+| Split manifest (planned) | dataset version, seed, split IDs, generator version and content hashes. |
+| Summary (planned) | source, claims[{text,evidence_ids}], uncertainty, missing_information, questions, abstained. Validate schema and case membership before display. |
+| Disposition (planned) | event_id, reviewer choice, optional rationale. Local browser storage. Keep separate from benchmark truth. |
+| Run (planned) | run ID, split and dataset hash, policy or prompt version, model snapshot, assumptions, raw output, elapsed time, token counts and cost basis. |
+
+## Metric definitions
+TP and FP are reviewed positives and negatives. FN and TN are allowed positives and negatives. Precision = TP/(TP+FP), recall = TP/(TP+FN), FPR = FP/(FP+TN), review share = (TP+FP)/N. A zero denominator returns null. Review expense = reviews × assumed unit price. Legitimate payment-minutes = FP × assumed delay per review. This simple model assumes allowed events experience zero added delay and does not model queueing. Flagged value sums all reviewed amounts. Flagged positive value sums reviewed amounts with a positive evaluator label. Avoided loss is unknown.
+
+## Ordered backlog
+| Priority | Depends on | Deliverable and exit check |
+|---|---|---|
+| 1 | Tested evaluator | Add lab/generate.py and data/manifest.json. Rebuild twice, compare hashes, verify disjoint IDs and label-free policy inputs. Freeze benchmark before tuning. |
+| 2 | Frozen split | Select three cutoffs on development, lock selection and objective, export holdout results once. Record counts and capacity sensitivity. Repeated tuning needs a new holdout. |
+| 3 | Results export | Add web/ (React, TypeScript, Vite), accessible comparison table and editable assumptions. Check keyboard operation, denominators and recomputation. Interview stopping point. |
+| 4 | Case schema | Add flagged-event workspace, baseline summary and local human disposition. Reject malformed or cross-case citations. Label prerecorded examples as fixtures. |
+| 5 | Validated adapter | Freeze 30 hand-labelled cases, six per primary category: ordinary, incomplete, contradictory, ambiguous and untrusted text. Separate prompt-development examples. Record required evidence, abstention expectation and human entailment key before running. |
+| 6 | Frozen cases | Compare baseline and optional offline local model on identical inputs. Log run metadata, schema pass count, valid citations/all citations, required IDs covered/required IDs, supported and unsupported claims/all claims, abstention confusion matrix, p50/p95 wall time and tokens/cost basis. Retain failures in denominators. Human checks each factual claim for entailment. Proposed gates: zero unsupported high-severity claims, all references valid, ≥90% required coverage and ≥90% expected abstentions met. Report counts and sample uncertainty. Test workflow benefit with timed, counterbalanced human review before claiming improvement. |
+| 7 | Recorded results and approval | Decision memo, setup/build and deployment instructions, safe static demo and portfolio entry. Specify what would need validation on authorized representative data before a controlled pilot. |
+
+Current layout: lab/policy.py (decisions and metrics), lab/example.py (four events), test_policy.py (regression tests), docs/PRD.md, docs/LOG.md. Later paths above are proposed.
