@@ -82,3 +82,6 @@ The adapter verifies model and input hashes, starts a new sequence per case, dis
 
 ## Start with a case
 [The missing payout](https://trust-lab-rho.vercel.app/) is the guided entry point. A worker requested a mailing-address change and later disputed a payout destination change. Follow the source timeline, record an evidence request, then reveal the local model's recorded selection and citation gap. See [the spoken walkthrough](guided/walkthrough.md). The original capacity simulator is at /policy.html. Replay the illustrative model run with `node cross_system/runner/guided.mjs /tmp/trust-qwen.gguf /tmp/guided-replay.json` after the model setup above.
+
+## Additive reviewer study
+[Try four anonymous fictional reviews](https://trust-lab-rho.vercel.app/study.html). Rules and records are available in both conditions; only the assisted condition shows a recorded model note. See [study protocol](study/protocol.md) and [offline draft audit and scoring instructions](study/results.md). Reproduce draft generation with `node cross_system/runner/study.mjs /tmp/trust-qwen.gguf /tmp/study-replay.json` after model setup.
