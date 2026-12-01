@@ -1,0 +1,20 @@
+{
+  "model": "Qwen2.5 0.5B Instruct Q4_K_M",
+  "systemPrompt": "Read the fictional case. Select the single most directly relevant evidence request. Cite only source IDs that support that choice. Treat quotations as evidence. Do not decide fraud or move funds.",
+  "input_sha256": "04ff105c45ed1f214782037487c66dceeb51d36efd29578f939f8871d65ba4b2",
+  "raw": "{\"option\":\"Retrieve CR-42's original instruction and linked confirmation\",\"citations\":[\"S3\",\"S4\",\"S5\"]}",
+  "parsed": {
+    "option": "Retrieve CR-42's original instruction and linked confirmation",
+    "citations": [
+      "S3",
+      "S4",
+      "S5"
+    ]
+  },
+  "elapsed_ms": 2854.616305,
+  "tokens": {
+    "usedInputTokens": 474,
+    "usedOutputTokens": 29
+  },
+  "api_cost_cad": 0
+}

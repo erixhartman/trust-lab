@@ -79,3 +79,6 @@ node --test cross_system/runner/protocol.test.mjs
 python3 -m http.server --directory web 8000
 ```
 The adapter verifies model and input hashes, starts a new sequence per case, disables GPU and uses greedy constrained decoding. A new output path preserves previous experiments. CPU timings depend on hardware. See cross_system/protocol.md and cross_system/decision.md for the scoring rules and release decision.
+
+## Start with a case
+[The missing payout](https://trust-lab-rho.vercel.app/) is the guided entry point. A worker requested a mailing-address change and later disputed a payout destination change. Follow the source timeline, record an evidence request, then reveal the local model's recorded selection and citation gap. See [the spoken walkthrough](guided/walkthrough.md). The original capacity simulator is at /policy.html. Replay the illustrative model run with `node cross_system/runner/guided.mjs /tmp/trust-qwen.gguf /tmp/guided-replay.json` after the model setup above.

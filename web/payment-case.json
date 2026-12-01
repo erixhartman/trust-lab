@@ -1,0 +1,13 @@
+{
+ "question":"What record would most directly help establish whether the worker authorized the payout destination change?",
+ "sources":[
+ {"id":"S1","time":"09:04","source":"Identity intake","text":"Document intake completed for this worker profile. Scope: initial onboarding. No payout-change consent was recorded by this check."},
+ {"id":"S2","time":"09:18","source":"Support transcript","text":"Worker: I moved last week. Can you update where my tax slip gets mailed? Agent: I've updated the mailing address. Worker: Thanks. My payment details should stay the same."},
+ {"id":"S3","time":"09:26","source":"Profile audit","text":"Payout destination changed from fictional destination A to B. Change request CR-42. Actor: profile service. Original request and confirmation are not included in this export."},
+ {"id":"S4","time":"09:34","source":"Investigator handoff","text":"Customer confirmed the address change in chat. Marked address follow-up complete. No change-request ID or payout destination is cited."},
+ {"id":"S5","time":"10:00","source":"Payment ledger","text":"Payment PAY-184, CAD 840.00, issued to fictional destination B. Worker receipt is not recorded in this ledger entry."},
+ {"id":"S6","time":"11:12","source":"Support follow-up","text":"Worker: My pay hasn't shown up. I asked you to change where you mail things. I didn't ask to change where my pay goes."},
+ {"id":"S7","time":"Standing guidance","source":"Fictional review policy","text":"To resolve disputed consent, request the original change instruction and its linked confirmation. A mailing-address confirmation and an onboarding check establish neither payout consent nor the identity of the requester."}
+ ],
+ "options":["Retrieve CR-42's original instruction and linked confirmation","Retrieve the tax-slip mailing label","Repeat the onboarding document intake"]
+}
