@@ -49,3 +49,13 @@ TP and FP are reviewed positives and negatives. FN and TN are allowed positives 
 | 7 | Recorded results and approval | Decision memo, setup/build and deployment instructions, safe static demo and portfolio entry. Specify what would need validation on authorized representative data before a controlled pilot. |
 
 Current layout: lab/policy.py (decisions and metrics), lab/example.py (four events), test_policy.py (regression tests), docs/PRD.md, docs/LOG.md. Later paths above are proposed.
+
+## Reproduce benchmark v1
+Run these commands from the repository root. The tracked manifests and experiment files preserve the original run. Selection reads development rows only.
+```sh
+python3 -m lab.generate
+python3 -m lab.benchmark select
+python3 -m lab.benchmark holdout
+python3 -m unittest -v
+```
+The first two backlog items are complete. Inspect experiments/policy-v1.json for the frozen cutoffs and experiments/holdout-v1.json for all confusion cells, rates, values and hypothetical costs. The generator allocates positives before drawing overlapping artificial scores. Its score distributions encode the assumed separability of these classes. Evidence IDs are placeholders for the later case workspace. The next increment is the comparison dashboard.

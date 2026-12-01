@@ -1,0 +1,65 @@
+{
+  "config_hash": "559c5774bf6b2eeb2d8211907b8fb1a6f27e601d99b8f077382358bb81e5db81",
+  "feasible": {
+    "100": [
+      "narrow"
+    ],
+    "250": [
+      "balanced",
+      "narrow"
+    ],
+    "500": [
+      "balanced",
+      "broad",
+      "narrow"
+    ]
+  },
+  "results": {
+    "balanced": {
+      "flagged_cents": 8600856,
+      "flagged_positive_cents": 1509545,
+      "fn": 16,
+      "fp": 152,
+      "fpr": 0.030707070707070707,
+      "legitimate_delay_minutes": 4560,
+      "precision": 0.1827956989247312,
+      "recall": 0.68,
+      "review_cost_cents": 93000,
+      "review_rate": 0.0372,
+      "reviews": 186,
+      "tn": 4798,
+      "tp": 34
+    },
+    "broad": {
+      "flagged_cents": 23585043,
+      "flagged_positive_cents": 1710084,
+      "fn": 12,
+      "fp": 437,
+      "fpr": 0.08828282828282828,
+      "legitimate_delay_minutes": 13110,
+      "precision": 0.08,
+      "recall": 0.76,
+      "review_cost_cents": 237500,
+      "review_rate": 0.095,
+      "reviews": 475,
+      "tn": 4513,
+      "tp": 38
+    },
+    "narrow": {
+      "flagged_cents": 4472614,
+      "flagged_positive_cents": 1198480,
+      "fn": 23,
+      "fp": 72,
+      "fpr": 0.014545454545454545,
+      "legitimate_delay_minutes": 2160,
+      "precision": 0.2727272727272727,
+      "recall": 0.54,
+      "review_cost_cents": 49500,
+      "review_rate": 0.0198,
+      "reviews": 99,
+      "tn": 4878,
+      "tp": 27
+    }
+  },
+  "run_id": "holdout-v1"
+}
